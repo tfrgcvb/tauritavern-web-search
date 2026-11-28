@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="TT DeepSeek AutoSearch — 隐私政策">
+<title>隐私政策 | TT DeepSeek AutoSearch</title>
+<style>:root{color-scheme:light dark;--bg:#f3f6fa;--paper:#fff;--ink:#17243a;--muted:#53657d;--line:#dce4ee;--accent:#245caa;--soft:#edf4ff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}a{color:var(--accent);text-underline-offset:3px}header,main,footer{max-width:900px;margin:auto;padding:0 24px}header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:26px;padding-bottom:22px}header a.brand{font-weight:750;color:var(--ink);text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:16px;font-size:14px}nav a[aria-current=page]{font-weight:700}article{background:var(--paper);padding:clamp(22px,5vw,50px);border:1px solid var(--line);border-radius:16px}h1{font-size:clamp(30px,5vw,46px);letter-spacing:-.025em;line-height:1.2;margin:0 0 15px}h2{font-size:21px;margin:30px 0 10px;line-height:1.45}p{margin:0 0 14px}ul{padding-left:1.4em;margin:0 0 16px}li{margin:5px 0}.eyebrow{font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:.14em;color:var(--accent);margin-bottom:10px}.lead{font-size:18px;color:var(--muted)}.note{padding:16px 20px;background:var(--soft);border-radius:10px;margin:22px 0}.muted,footer{color:var(--muted);font-size:14px}footer{padding-top:20px;padding-bottom:40px}footer a{margin-right:15px}.button{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:24px 0}.cards section{border:1px solid var(--line);padding:16px;border-radius:10px}.cards h2{margin:0 0 6px;font-size:17px}.cards p{margin:0;font-size:14px}@media(prefers-color-scheme:dark){:root{--bg:#111827;--paper:#182337;--ink:#edf2fa;--muted:#b0bed2;--line:#34435b;--accent:#8bbaff;--soft:#22344e}.button{color:#10223b}}</style>
+</head>
+<body>
+<header><a class="brand" href="./index.html">TT DeepSeek AutoSearch</a><nav aria-label="网站导航"><a href="./index.html">首页</a><a href="./privacy.html" aria-current="page">隐私政策</a><a href="./terms.html">服务条款</a><a href="https://github.com/tfrgcvb/tauritavern-web-search">GitHub</a></nav></header>
+<main><article><p class="eyebrow">Privacy Policy</p><h1>隐私政策</h1><p class="muted">更新日期：2026 年 11 月 28 日</p>
+<p>本政策适用于 TT DeepSeek AutoSearch 扩展、随项目提供的可选中继代码和本项目说明网站，由 GitHub 用户 tfrgcvb 维护。它不适用于其他独立插件或用户自行选择的服务。</p>
+<h2>1. 处理哪些信息</h2><ul><li>你主动输入的辅助对话、检索关键词、网页地址以及为研究任务获取的网页内容和引用。</li><li>当你开启引用酒馆历史时，为提供上下文而选取的近期对话；扩展生成的研究结果可能随酒馆消息交给已配置的主模型。</li><li>扩展设置（连接模式、中继地址、搜索偏好等）及用户提供的 DeepSeek API 密钥或中继访问口令。</li></ul>
+<h2>2. 处理目的与接收方</h2><p>信息用于执行你发起的辅助对话、搜索、网页读取、分析和生成回复。直连模式将请求发往 DeepSeek；中继模式将相关数据及访问凭据发往你配置的 Worker，Worker 再调用 DeepSeek。你选择把研究资料用于主模型时，资料可能发送至酒馆配置的模型服务。各服务分别适用其自身的隐私政策和保留规则。</p>
+<p>参考：<a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">DeepSeek 隐私政策</a>、<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 隐私政策</a>、<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
+<h2>3. 保存与保留</h2><p>辅助对话历史和临时缓存由扩展在当前运行会话中维护。配置通过酒馆的设置保存机制保存。仅当你主动选择记住密钥时，扩展才将直连密钥写入本机浏览器 localStorage；该存储不是加密密钥保险库。中继口令由扩展在当前运行会话中持有。随项目提供的 Worker 从部署者配置的 Secrets 读取服务凭据；当前 Worker 代码未包含用于长期保存请求正文的数据库。</p><p>酒馆自身、模型服务、Worker 运营者及托管平台可能另有历史、日志和数据保留机制，本项目无法替这些独立服务承诺保留期限。</p>
+<h2>4. Google 用户数据</h2><p>当前公开版本没有实现 Google OAuth 或请求 Google API 权限，因此没有通过 Google OAuth 获取、保存或共享 Google 用户数据的功能。若以后增加 Google 授权功能，将在启用前更新本政策，明确实际申请的权限、用途、接收方、保留与删除方式，并遵守适用的 Google API 用户数据政策。本政策不能替代其他应用的 Google OAuth 数据披露。</p>
+<h2>5. 数据安全与用户控制</h2><p>请仅使用可信的 HTTPS 服务和自己控制或信任的中继，不要在对话或公开反馈中发送密钥。不要将记住密钥的设备交给不可信用户。你可关闭引用历史、关闭扩展、使用清除联网历史功能，或使用设置中的清除凭据按钮移除本机密钥和会话口令。清除联网历史会阻止相关研究回合进入后续 DeepSeek 上下文，不保证删除酒馆已有消息、面板历史或第三方服务已保存的数据。外部服务的数据删除和密钥撤销需通过相应服务处理。</p>
+<h2>6. 网站与反馈</h2><p>本说明网站为静态网页，没有自行设置的登录表单、分析脚本或追踪 Cookie。GitHub Pages 托管服务可能依照 GitHub 隐私声明处理访问日志等信息。通过 GitHub Issues 反馈的问题通常公开可见，请不要发布任何敏感个人信息或凭据。</p>
+<h2>7. 联系和更新</h2><p>隐私问题、更正或删除请求可通过 <a href="https://github.com/tfrgcvb/tauritavern-web-search/issues">GitHub Issues</a> 联系维护者，先提供不含敏感信息的请求说明。涉及私人资料时请勿将其直接附在公开问题中。政策更新将在本页公布，并标明更新日期。</p></article></main>
+<footer><p>TT DeepSeek AutoSearch · 项目维护者：tfrgcvb</p><a href="./privacy.html">隐私政策</a><a href="./terms.html">服务条款</a><a href="https://github.com/tfrgcvb/tauritavern-web-search/issues">问题反馈</a></footer>
+</body>
+</html>
